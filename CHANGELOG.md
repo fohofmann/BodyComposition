@@ -4,6 +4,9 @@
 
 ### Security
 
+- Update Pillow, filelock, pypdf, msgpack, certifi, and setuptools to patched
+  releases, including the pinned package build backend, and raise their
+  minimum versions to prevent vulnerable dependency resolution.
 - Update vulnerable PDF, HTTP, package-management, MONAI, and PyTorch Lightning
   dependencies, with minimum patched versions enforced during resolution.
 - Audit optional test and release dependencies as well as the runtime.
